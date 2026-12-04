@@ -1,10 +1,10 @@
-f934f6ac512692d834d1f0dc26ceafed *DESCRIPTION
+9ffcb6814ff7279149971775f62ca469 *DESCRIPTION
 86d3a6a7121e9977261282c85a20eb57 *NAMESPACE
-c78deb22fa4c8b551bb384da00deefaf *NEWS.md
+c7c7c02d3c5043e29707854c4cfa4980 *NEWS.md
 b583564148b0b2d53ed8c3ac79722706 *R/ROpenCVLite.R
-1ff0896a5d85b1678744341b3dc5f262 *R/install.R
-c040ac29f55add757eb952a0e3bfc7ca *R/utils.R
-99b8ddb530168f5dc15daa2dbc28016a *R/zzz.R
+26ea71db7d4665bec27cb5c5e6911ab0 *R/install.R
+e24ec3a424a9fc68c13393f74395083c *R/utils.R
+450031c705383db622fc42265fb968bb *R/zzz.R
 c348aa378ab269e7f7db895dad801862 *README.md
 781ca8471c2ffa0f1a03084c484e368c *build/vignette.rds
 3c106e0e1e9f6ef40127d22cde218a34 *configure
@@ -28,7 +28,9 @@ a9406669a045d9aaac6b1129705c5da2 *man/opencvConfig.Rd
 ae9e93f2f6bb7756d08e52a4b284ebda *tests/testthat.R
 eeab02abc51ceebdc72c98ed097ae8e9 *tests/testthat/_snaps/install.md
 38bc02669a91ac36b0fb045e904ca6bc *tests/testthat/_snaps/utils.md
+e959e63d96392a1b7f2f38d7653bee3c *tests/testthat/fixtures/opencv_probe.cpp
+d9ecdad12b929bbd32dbb6063fa421a4 *tests/testthat/test-compile.R
 b71e314034c063cd63057ea533bfce20 *tests/testthat/test-install.R
-f03dae6c980266e1d43c898dc5ef7c0d *tests/testthat/test-utils.R
+63d43d3f0c691b8c8555e539b8dd27ff *tests/testthat/test-utils.R
 adda57d2cea8a8fa4999809787fa3b1a *vignettes/install.Rmd
 f596806f55184d9b03f30b83e27c912c *vignettes/usage.Rmd
